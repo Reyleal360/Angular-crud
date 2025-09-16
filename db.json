@@ -1,22 +1,32 @@
 {
   "usuarios": [
     {
-      "id": "1",
+      "id": 1,
       "nombre": "Juan",
       "email": "juan@mail.com",
-      "edad": 22
+      "edad": 25,
+      "telefono": "3001234567"
     },
     {
-      "id": "2",
+      "id": 2,
       "nombre": "Ana",
       "email": "ana@mail.com",
-      "edad": 30
+      "edad": 30,
+      "telefono": "3019876543"
     },
     {
-      "id": "248a",
+      "id": "b6bb",
       "nombre": "sasha",
-      "email": "",
-      "edad": 0
+      "email": "rexleal360@gmail.com",
+      "edad": 17,
+      "telefono": "300151302"
+    },
+    {
+      "id": "301e",
+      "nombre": "sasha",
+      "email": "rexleal360@gmail.com",
+      "edad": 324,
+      "telefono": "1"
     }
   ]
 }

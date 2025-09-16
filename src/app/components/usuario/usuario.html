@@ -37,6 +37,11 @@
         />
       </div>
 
+      <div class="mb-4">
+        <label class="form-label">telefono</label>
+              <input [(ngModel)]="usuarioSeleccionado.telefono" name="telefono" placeholder="Teléfono" required>
+
+      </div>
       <button type="submit" class="btn btn-success">
         {{ editando ? 'Actualizar' : 'Crear' }}
       </button>
@@ -60,6 +65,7 @@
           <th>Nombre</th>
           <th>Email</th>
           <th>Edad</th>
+          <th>Teléfono</th> <!-- 👈 Nueva columna -->
           <th>Acciones</th>
         </tr>
       </thead>
@@ -68,6 +74,8 @@
           <td>{{ usuario.nombre }}</td>
           <td>{{ usuario.email }}</td>
           <td>{{ usuario.edad }}</td>
+          <td>{{ usuario.telefono }}</td> <!-- 👈 Mostrar el nuevo campo -->
+
           <td>
             <button class="btn btn-primary btn-sm" (click)="editarUsuario(usuario)">Editar</button>
             <button class="btn btn-danger btn-sm" (click)="eliminarUsuario(usuario.id!)">Eliminar</button>

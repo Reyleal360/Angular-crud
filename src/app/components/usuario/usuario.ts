@@ -13,7 +13,7 @@ import { UsuarioService } from '../../services/usuario';
 })
 export class UsuarioComponent implements OnInit {
   usuarios: Usuario[] = [];
-  usuarioSeleccionado: Usuario = { nombre: '', email: '', edad: 0 };
+  usuarioSeleccionado: Usuario = { nombre: '', email: '', edad: 0 , telefono: 0};
   editando = false;
 
   constructor(private usuarioService: UsuarioService) {}
@@ -55,7 +55,7 @@ export class UsuarioComponent implements OnInit {
   }
 
   resetearFormulario() {
-    this.usuarioSeleccionado = { nombre: '', email: '', edad: 0 };
+    this.usuarioSeleccionado = { nombre: '', email: '', edad: 0, telefono: 0 };
     this.editando = false;
   }
 }
