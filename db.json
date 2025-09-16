@@ -1,0 +1,22 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "Juan",
+      "email": "juan@mail.com",
+      "edad": 22
+    },
+    {
+      "id": "2",
+      "nombre": "Ana",
+      "email": "ana@mail.com",
+      "edad": 30
+    },
+    {
+      "id": "248a",
+      "nombre": "sasha",
+      "email": "",
+      "edad": 0
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+<div class="card">
+  <div class="card-header">
+    <h2>{{ editando ? 'Editar Usuario' : 'Nuevo Usuario' }}</h2>
+  </div>
+  <div class="card-body">
+    <form (ngSubmit)="guardarUsuario()" #usuarioForm="ngForm">
+      <div class="mb-3">
+        <label class="form-label">Nombre</label>
+        <input
+          type="text"
+          [(ngModel)]="usuarioSeleccionado.nombre"
+          name="nombre"
+          class="form-control"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input
+          type="email"
+          [(ngModel)]="usuarioSeleccionado.email"
+          name="email"
+          class="form-control"
+          required
+        />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Edad</label>
+        <input
+          type="number"
+          [(ngModel)]="usuarioSeleccionado.edad"
+          name="edad"
+          class="form-control"
+          required
+        />
+      </div>
+
+      <button type="submit" class="btn btn-success">
+        {{ editando ? 'Actualizar' : 'Crear' }}
+      </button>
+      <button type="button" class="btn btn-secondary" (click)="resetearFormulario()">
+        Cancelar
+      </button>
+    </form>
+  </div>
+</div>
+
+<hr />
+
+<div class="card mt-4">
+  <div class="card-header">
+    <h2>Lista de Usuarios</h2>
+  </div>
+  <div class="card-body">
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Email</th>
+          <th>Edad</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let usuario of usuarios">
+          <td>{{ usuario.nombre }}</td>
+          <td>{{ usuario.email }}</td>
+          <td>{{ usuario.edad }}</td>
+          <td>
+            <button class="btn btn-primary btn-sm" (click)="editarUsuario(usuario)">Editar</button>
+            <button class="btn btn-danger btn-sm" (click)="eliminarUsuario(usuario.id!)">Eliminar</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
